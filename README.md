@@ -13,7 +13,7 @@ python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
-Each figure has a PNG, a vector PDF, and a CSV table in `plots/`. The full scan uses 61 coupling samples and 123 phase samples. To regenerate Figure 3 alone or choose a denser scan:
+<!-- Each figure has a PNG, a vector PDF, and a CSV table in `plots/`. The full scan uses 61 coupling samples and 123 phase samples. To regenerate Figure 3 alone or choose a denser scan:
 
 ```sh
 python reproduce.py --figures 3
@@ -29,7 +29,7 @@ python reproduce.py --figures 3 4 5 --points 121 --output fine-scan
 | 9 and 14 | Evaluate the two CP asymmetries against the heavy mass splitting. |
 | 10 and 15 | Combine the phase-dependent CP asymmetries with the two-species Boltzmann solution. |
 
-For a single point in Python, the solver returns one signed response coefficient per heavy species. Multiply by the CP asymmetry as follows.
+For a single point in Python, the solver returns one signed response coefficient per heavy species. Multiply by the CP asymmetry as follows. -->
 
 ```python
 from rates import Benchmark, ThermalRates
